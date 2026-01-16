@@ -1,9 +1,12 @@
 {
-  "name": "s3-doc-mcp",
+  "name": "@iflow-mcp/yoanbernabeu-s3-doc-mcp",
   "version": "0.0.0",
   "description": "HTTP MCP server for S3 documentation with RAG using HNSWLib and Ollama",
   "main": "dist/index.js",
   "type": "module",
+  "bin": {
+    "iflow-mcp-yoanbernabeu-s3-doc-mcp": "dist/index.js"
+  },
   "scripts": {
     "build": "tsc",
     "dev": "tsx watch src/index.ts",

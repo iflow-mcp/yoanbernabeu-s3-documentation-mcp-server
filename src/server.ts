@@ -305,6 +305,13 @@ export class S3DocMCPServer {
   }
 
   /**
+   * Connect the server to a transport (for stdio mode)
+   */
+  async connect(transport: any): Promise<void> {
+    await this.server.connect(transport);
+  }
+
+  /**
    * Start the server with HTTP transport
    */
   async start(): Promise<void> {
@@ -367,4 +374,3 @@ export class S3DocMCPServer {
     });
   }
 }
-
